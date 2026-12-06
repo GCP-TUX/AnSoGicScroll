@@ -26,7 +26,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          include:
           - os: ubuntu-26.04
             codename: resolute
           - os: ubuntu-24.04
