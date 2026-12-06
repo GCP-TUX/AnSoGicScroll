@@ -13,7 +13,7 @@ Reemplaza `CANAL` con el valor de la tabla:
 ```bash
 # 1. Importar la clave GPG del repositorio
 curl -fsSL https://gcp-tux.github.io/AnSoGicScroll/pubkey.gpg | \
-    sudo gpg --dearmor -o /usr/share/keyrings/ansogicscroll.gpg
+    sudo gpg --dearmor --yes -o /usr/share/keyrings/ansogicscroll.gpg
 
 # 2. Agregar el repositorio
 echo "deb [signed-by=/usr/share/keyrings/ansogicscroll.gpg] \

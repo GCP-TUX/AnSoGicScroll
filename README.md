@@ -38,7 +38,7 @@ Replace `CHANNEL` below with the value from the table:
 
 ```bash
 curl -fsSL https://gcp-tux.github.io/AnSoGicScroll/pubkey.gpg | \
-    sudo gpg --dearmor -o /usr/share/keyrings/ansogicscroll.gpg
+    sudo gpg --dearmor --yes -o /usr/share/keyrings/ansogicscroll.gpg
 
 echo "deb [signed-by=/usr/share/keyrings/ansogicscroll.gpg] \
 https://gcp-tux.github.io/AnSoGicScroll CHANNEL main" | \
