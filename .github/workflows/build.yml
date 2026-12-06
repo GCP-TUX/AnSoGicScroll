@@ -26,6 +26,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          include:
+          - os: ubuntu-26.04
+            codename: resolute
           - os: ubuntu-24.04
             codename: noble
           - os: ubuntu-22.04
@@ -234,6 +237,12 @@ jobs:
       - name: Instalar herramientas de empaquetado
         run: sudo apt-get update && sudo apt-get install -y dpkg-dev apt-utils gnupg createrepo-c
 
+      - name: Descargar el .deb (resolute / Ubuntu 26.04)
+        uses: actions/download-artifact@v4
+        with:
+          name: AnSoGicScroll-linux-deb-resolute
+          path: dist-resolute
+
       - name: Descargar el .deb (noble / Ubuntu 24.04)
         uses: actions/download-artifact@v4
         with:
@@ -271,6 +280,18 @@ jobs:
         run: |
           gpg --armor --export "${{ secrets.GPG_KEY_ID }}" > pubkey.gpg
           cp pubkey.gpg repo-checkout/pubkey.gpg
+
+      - name: Construir/actualizar repositorio APT (resolute / Ubuntu 26.04)
+        env:
+          GPG_KEY_ID: ${{ secrets.GPG_KEY_ID }}
+          GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
+          REPO_DIR: repo-checkout
+          CODENAME: resolute
+        run: |
+          chmod +x scripts/publish-apt-repo.sh
+          DEB_PATH=$(find dist-resolute -name "*.deb" | head -n1)
+          echo "DEB (resolute) encontrado: ${DEB_PATH}"
+          ./scripts/publish-apt-repo.sh "${DEB_PATH}"
 
       - name: Construir/actualizar repositorio APT (noble / Ubuntu 24.04)
         env:
