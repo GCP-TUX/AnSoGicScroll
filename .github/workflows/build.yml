@@ -114,7 +114,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        fedora_version: [41, 42]
+        fedora_version: [41, 42, 43, 44, 45]
     runs-on: ubuntu-latest
     container: fedora:${{ matrix.fedora_version }}
     steps:
@@ -246,17 +246,11 @@ jobs:
           name: AnSoGicScroll-linux-deb-jammy
           path: dist-jammy
 
-      - name: Descargar el .rpm (Fedora 41)
+      - name: Descargar los .rpm de Fedora
         uses: actions/download-artifact@v4
         with:
-          name: AnSoGicScroll-fedora-rpm-41
-          path: dist-rpm-41
-
-      - name: Descargar el .rpm (Fedora 42)
-        uses: actions/download-artifact@v4
-        with:
-          name: AnSoGicScroll-fedora-rpm-42
-          path: dist-rpm-42
+          pattern: AnSoGicScroll-fedora-rpm-*
+          path: dist-rpm
 
       - name: Importar clave GPG privada
         run: |
@@ -302,29 +296,19 @@ jobs:
           echo "DEB (jammy) encontrado: ${DEB_PATH}"
           ./scripts/publish-apt-repo.sh "${DEB_PATH}"
 
-      - name: Construir/actualizar repositorio RPM (Fedora 41)
+      - name: Construir/actualizar repositorios RPM
         env:
           GPG_KEY_ID: ${{ secrets.GPG_KEY_ID }}
           GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
           REPO_DIR: repo-checkout
-          FEDORA_VER: "41"
         run: |
           chmod +x scripts/publish-rpm-repo.sh
-          RPM_PATH=$(find dist-rpm-41 -name "*.rpm" | head -n1)
-          echo "RPM (Fedora 41) encontrado: ${RPM_PATH}"
-          ./scripts/publish-rpm-repo.sh "${RPM_PATH}"
-
-      - name: Construir/actualizar repositorio RPM (Fedora 42)
-        env:
-          GPG_KEY_ID: ${{ secrets.GPG_KEY_ID }}
-          GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
-          REPO_DIR: repo-checkout
-          FEDORA_VER: "42"
-        run: |
-          chmod +x scripts/publish-rpm-repo.sh
-          RPM_PATH=$(find dist-rpm-42 -name "*.rpm" | head -n1)
-          echo "RPM (Fedora 42) encontrado: ${RPM_PATH}"
-          ./scripts/publish-rpm-repo.sh "${RPM_PATH}"
+          for dir in dist-rpm/AnSoGicScroll-fedora-rpm-*; do
+            export FEDORA_VER="${dir##*-}"
+            RPM_PATH=$(find "$dir" -name "*.rpm" | head -n1)
+            echo "RPM (Fedora ${FEDORA_VER}) encontrado: ${RPM_PATH}"
+            ./scripts/publish-rpm-repo.sh "${RPM_PATH}"
+          done
 
       - name: Commit y push a gh-pages
         run: |
