@@ -23,10 +23,10 @@ Maintainer: Gicel Cordoba Pech <gicel.cordoba@hotmail.com>
 Installed-Size: 614
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-imgcodecs406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libpipewire-0.3-0t64 (>= 0.3.1), libqt6core6t64 (>= 6.4.0), libqt6dbus6t64 (>= 6.4.0), libqt6gui6t64 (>= 6.4.0), libqt6widgets6t64 (>= 6.3.0), libstdc++6 (>= 13.1), libx11-6
 Filename: pool/stable/main/a/ansogicscroll/AnSoGicScroll-0.1.1-Linux.deb
-Size: 249540
-MD5sum: adbd140ac37bc9dd9126e5fa4789787d
-SHA1: cdb83362fe8ca22665275e44fcde678b91076220
-SHA256: 40f313b2336bdb20bb35da0bc2b273a5463cf8a7c5797271bd85a36ba04d13c2
-SHA512: 84482fca3b9cf0f41ea2b9d18e0eed6a533f745ec088f9b25aa78c5fcab3aceb35573b9c9aacd94ac7fae6d3790920b169777a0a3c30e85a2f7f921dc8c1fdc1
+Size: 249542
+MD5sum: fca1dd75483f94e9171176966ef33f9b
+SHA1: 91492b5cfe724e840de43328eb6f8efbf523c766
+SHA256: 0b8970c67761e8eec2d34f2be834919a49b75523047c6d076c4973cf39757c07
+SHA512: df6fea50c1c320c8e189e2283c146f0977f6e51bc2f45508d6f8692d7e4e4d5c68c57dc9b4f3e413199dce0e9c7ceea535397ac2651db439dab15c5a97645014
 Description: Captura de pantalla con autoscroll inteligente
 
