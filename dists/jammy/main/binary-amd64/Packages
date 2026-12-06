@@ -14,3 +14,19 @@ SHA256: 8c293837da936895a86081c345f74d41d2a8911d54ded18344ebc5e12bfac162
 SHA512: b19828a884f6a8c2b48fa4bb6f4cefe9e0b9a7e53dd1bde712aa5c1d2f58f9c24400845811dbfa8c20aa985dea18a86ffc8a078291119730258ea663d26f9c1d
 Description: Captura de pantalla con autoscroll inteligente
 
+Package: ansogicscroll
+Architecture: amd64
+Version: 0.1.1
+Priority: optional
+Section: utils
+Maintainer: Gicel Cordoba Pech <gicel.cordoba@hotmail.com>
+Installed-Size: 616
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libopencv-core4.5d (>= 4.5.4+dfsg), libopencv-imgcodecs4.5d (>= 4.5.4+dfsg), libopencv-imgproc4.5d (>= 4.5.4+dfsg), libpipewire-0.3-0 (>= 0.3.1), libqt6core6 (>= 6.2.0), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 9), libx11-6
+Filename: pool/jammy/main/a/ansogicscroll/AnSoGicScroll-0.1.1-Linux.deb
+Size: 246540
+MD5sum: 6123c25dc22b4c8f82e33583f8a21002
+SHA1: fc2fbfb9a0d83fcde7f537f56e771bcd77ed14cb
+SHA256: 260bc0eb69c534fc3ea66f2baf23768e7a68219c3cef07ed4351a15f741cb742
+SHA512: 33bf35660d86fc43bec138cbd419f78cc4b8c5368b6d85199cb28702627b6c4b9af56bc2f49d3d079c7837feda5a41cb31d66b7c668ae56b375832bb1f1ca5c6
+Description: Captura de pantalla con autoscroll inteligente
+

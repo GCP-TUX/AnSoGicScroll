@@ -5,21 +5,21 @@ Codename: jammy
 Architectures: amd64
 Components: main
 Description: Repositorio APT de AnSoGicScroll
-Date: Sun, 26 Jul 2026 02:05:54 +0000
-Date: Sun, 26 Jul 2026 02:05:54 +0000
+Date: Sun, 06 Dec 2026 22:04:07 +0000
+Date: Sun, 06 Dec 2026 22:04:07 +0000
 MD5Sum:
- d4dffa89e00680cc22c07855c74c3e7e              232 Release
- 8929b10af3f03d351102c237d2a98342              933 main/binary-amd64/Packages
- e9c6c4de1411b9dc674c090106e3d8ed              589 main/binary-amd64/Packages.gz
+ 8a56e36bfa02c0adf911407fb9875fe4              232 Release
+ 6d9ea5be8ca35422172e1fc3863132ac             1866 main/binary-amd64/Packages
+ b8b396064bfae8f34c0174699b165b1e              783 main/binary-amd64/Packages.gz
 SHA1:
- bb011aa7b191da9c4967444c4ab58a124c9259cf              232 Release
- 828db8ddc676bf45b7877f14a6371e3e11295a77              933 main/binary-amd64/Packages
- ff1ab7e7f5f27b21f13d98de5715ceea4b47aa05              589 main/binary-amd64/Packages.gz
+ f77914b289323bc96971a31b58e821ca955b8060              232 Release
+ b98d0917e10177fcee142a75f3680e3dc97b658d             1866 main/binary-amd64/Packages
+ bbb017757f729da2a84c5057c197f68d2c3ef404              783 main/binary-amd64/Packages.gz
 SHA256:
- 0dcb136e5168e4a761f970769c3044b728be5a57f6557768ad8999b6afbb5427              232 Release
- f288d5289e9d13a2b88671a2aff0cbbe1cdaae2595e683ec3476a32638a1f993              933 main/binary-amd64/Packages
- 9e14edc64320eb8eecb5b2540177b37aaf596919306e0977de44adeda87dbe78              589 main/binary-amd64/Packages.gz
+ 0b93de319410e474064f8501220ef9a2d2f1edadca62ef339813809c13f8ed85              232 Release
+ c5242996c4fec4ad7debe139639bf547f92640111d4a40684aef255af5ce91f0             1866 main/binary-amd64/Packages
+ 110082cd056e211eda4228282f9a0dd7ccdcfb8be2917f5bb96fbd0d60971ac6              783 main/binary-amd64/Packages.gz
 SHA512:
- 90ea4cb787196889a8c2298db5cb2a1d3c1d3e5ef15ac7f4ed6e3dc04641133b07e6fa4eea871307eebb9ac2b889f3c65fa4f90c84c7db3816c621a426df74e0              232 Release
- 7faa0a92bc35459d61ff590aee6be781813e05d6b822267187112a678e1c259de8e051a4cd687dec04b86a2a466b42baf54c18ce4aa338f6e4b7b47d1fc202b0              933 main/binary-amd64/Packages
- 22aee4c3dec526e4264e12686910885eb2f637d5abee8802c3a267c76070524379beadb6d9305a725a6fc310716be3078633a16d041c8a0d85cf1c9ac4362e1e              589 main/binary-amd64/Packages.gz
+ ce237e47feb78f6b7c71bcc86fa0482610e0e38fc7c51f7a0bdbed5093c19ae584e4b8f7ca64ac4292722fc13cd172650d834e549693503c4dd691cdb534c946              232 Release
+ 737bdaac7634e404d80e30a16c9b61a0fd43dafe7b1a6d518bdc6a46e5d7fdfc59a7edc4138b589ac556602690d01943f7c12257402bc644ebb458ce695ec392             1866 main/binary-amd64/Packages
+ af80a541cb89ffbf6e007cc74fe68e4392c9cbfeccbe53e9e292754cd2640eb9e9528fd5165372a1a8fadbbe3029ad7fabffb1f590c7b87a62ce2e1d7037020d              783 main/binary-amd64/Packages.gz
