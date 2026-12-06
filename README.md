@@ -24,39 +24,37 @@ A cross-platform screenshot tool with **smart auto-scroll capture**: it captures
 
 ## Installation
 
-### Linux — Debian / Ubuntu 24.04+ (via APT)
+### Linux — Ubuntu / Debian (via APT)
+
+Pick the channel that matches your Ubuntu version:
+
+| Ubuntu version         | Channel    |
+|------------------------|------------|
+| 26.04 LTS (Resolute)   | `resolute` |
+| 24.04 LTS (Noble)      | `stable`   |
+| 22.04 LTS (Jammy)      | `jammy`    |
+
+Replace `CHANNEL` below with the value from the table:
 
 ```bash
 curl -fsSL https://gcp-tux.github.io/AnSoGicScroll/pubkey.gpg | \
     sudo gpg --dearmor -o /usr/share/keyrings/ansogicscroll.gpg
 
 echo "deb [signed-by=/usr/share/keyrings/ansogicscroll.gpg] \
-https://gcp-tux.github.io/AnSoGicScroll stable main" | \
+https://gcp-tux.github.io/AnSoGicScroll CHANNEL main" | \
     sudo tee /etc/apt/sources.list.d/ansogicscroll.list
 
 sudo apt update
 sudo apt install ansogicscroll
 ```
 
-### Linux — Ubuntu 22.04 (via APT)
-
-Same as above, but use `jammy` instead of `stable`:
-
-```bash
-curl -fsSL https://gcp-tux.github.io/AnSoGicScroll/pubkey.gpg | \
-    sudo gpg --dearmor -o /usr/share/keyrings/ansogicscroll.gpg
-
-echo "deb [signed-by=/usr/share/keyrings/ansogicscroll.gpg] \
-https://gcp-tux.github.io/AnSoGicScroll jammy main" | \
-    sudo tee /etc/apt/sources.list.d/ansogicscroll.list
-
-sudo apt update
-sudo apt install ansogicscroll
-```
+> Other Debian-based distros (Debian, Kali, Linux Mint, Pop!_OS…): use the
+> channel of the Ubuntu release yours is based on. If `apt` reports missing
+> dependencies, use the [AppImage](#linux--any-distro-appimage) instead.
 
 See [INSTALL_APT.md](INSTALL_APT.md) for more details.
 
-### Linux — Fedora (via DNF)
+### Linux — Fedora 41–45 (via DNF)
 
 ```bash
 sudo curl -fsSL https://gcp-tux.github.io/AnSoGicScroll/pubkey.gpg \
